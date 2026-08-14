@@ -1,0 +1,7 @@
+# dsh-auto-model bundle layer: applied over dsh-base when a profile lists
+# this bundle. The plugin registers its own `deepseek-auto` provider route whose
+# directory entry is generated at runtime, so no llm-deepseek override is needed.
+
+- insert:
+    - id: auto-model
+      name: dsh-auto-model

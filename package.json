@@ -1,0 +1,18 @@
+{
+  "name": "dsh-auto-model",
+  "version": "0.1.0",
+  "description": "Auto model selection for DeepSeek Harness: routes each turn to V4 Flash or V4 Pro through a classifier call",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
