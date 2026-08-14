@@ -1,5 +1,7 @@
 # dsh-auto-model
 
+English | [中文](README.zh.md)
+
 A [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) bundle that adds an **Auto** model option. When a session selects `auto`, the plugin classifies each turn with a small Flash call and routes it to `deepseek-v4-flash` (SIMPLE) or `deepseek-v4-pro` (COMPLEX).
 
 It is a plain-JavaScript bundle, so it installs straight from a git host with no build step. It uses only shipped core APIs and runs against an unmodified harness.
