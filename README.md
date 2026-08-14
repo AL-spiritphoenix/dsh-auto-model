@@ -19,7 +19,7 @@ dsh plugin --profile web add ./dsh-auto-model
 From GitHub:
 
 ```sh
-dsh plugin --profile web add github:you/dsh-auto-model
+dsh plugin --profile web add github:AL-spiritphoenix/dsh-auto-model
 ```
 
 Then boot it:
